@@ -1,27 +1,24 @@
-import './App.css';
+// src/App.js
+import React from 'react';
+import './Wedding/App.css';
+import Header from './Wedding/Header';
+import Hero from './Wedding/Hero';
+import About from './Wedding/About';
+import Gallery from './Wedding/Gallery';
+import Service from './Wedding/Service';
+import Contact from './Wedding/Contact';
+import Footer from './Wedding/Footer';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src="Octocat.png" className="App-logo" alt="logo" />
-        <p>
-          GitHub Codespaces <span className="heart">♥️</span> React
-        </p>
-        <p className="small">
-          Edit <code>src/App.jsx</code> and save to reload.
-        </p>
-        <p>
-          <a
-            className="App-link"
-            href="https://reactjs.org"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Learn React
-          </a>
-        </p>
-      </header>
+      <Header />
+      <Hero />
+      <About />
+      <Gallery />
+      <Service />
+      <Contact />
+      <Footer />
     </div>
   );
 }
